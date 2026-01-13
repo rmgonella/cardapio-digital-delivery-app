@@ -1,0 +1,9 @@
+# Ativar exibição de erros PHP
+php_flag display_errors on
+php_value error_reporting 32767
+
+# Impedir listagem de diretórios
+Options -Indexes
+
+# Configuração básica de charset
+AddDefaultCharset UTF-8
